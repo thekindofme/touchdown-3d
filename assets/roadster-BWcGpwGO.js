@@ -1,0 +1,1 @@
+var e=new URL(`roadster-B4ZwiRBZ.bin`,import.meta.url).href;export{e as default};

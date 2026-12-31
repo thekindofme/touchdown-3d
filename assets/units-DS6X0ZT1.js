@@ -1,0 +1,1 @@
+var e=.001,t=t=>1.2*2**t*e;export{t as n,e as t};

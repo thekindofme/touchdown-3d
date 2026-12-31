@@ -1,0 +1,1 @@
+var e=new URL(`pad-falcon-CmuhU1Nl.bin`,import.meta.url).href;export{e as default};
